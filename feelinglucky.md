@@ -1,7 +1,5 @@
 # Feeling Lucky
 
-Feeling lucky is a url address which can return 
-
 The base URL is 
 https://r6db.com/api/v2/feelinglucky
 
@@ -36,4 +34,4 @@ Using id with default template:
 https://r6db.com/api/v2/feelinglucky/?id=1b50085a-8a20-4ce6-b75f-db6a00e4d718
 
 Name search with custom template:
-https://r6db.com/api/v2/feelinglucky/?name=acceptfaith&template=_name_%20|%20Rank:%20_rank_%20|%20Global%20%23_globalleaderboard_
+[https://r6db.com/api/v2/feelinglucky/?name=acceptfaith&template=_name_%20|%20Rank:%20_rank_%20|%20Global%20%23_globalleaderboard_](https://r6db.com/api/v2/feelinglucky/?name=acceptfaith&template=_name_%20|%20Rank:%20_rank_%20|%20Global%20%23_globalleaderboard_)
