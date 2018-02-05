@@ -1,7 +1,8 @@
 # Ubi Siege API
 
 notes:
- -user defined params are prefixed with an @
+
+ - user defined params are prefixed with an @
  - CSL means comma-seperated list
 
 ## Authentication
