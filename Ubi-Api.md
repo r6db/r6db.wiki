@@ -61,7 +61,6 @@ on successful login the server will return with the following:
     - key
        - nameOnPlatform
        - idOnPlatform
-       - userId
    - vals
     name or id (it seems to also accept multiple as CSL)
 
